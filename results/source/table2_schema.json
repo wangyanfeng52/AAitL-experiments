@@ -1,0 +1,54 @@
+{
+  "table_id": "table2_pairwise_summary",
+  "title": "Full-AAitL 相对各基线模型的 Pairwise 汇总结果",
+  "task_type": "pairwise_comparison",
+  "value_requirement": "structure_only_no_numeric_values",
+  "metric": {
+    "primary": "Pairwise",
+    "display_name": "Pairwise Win Rate",
+    "comparison_direction": "Full-AAitL vs BaselineModel",
+    "reference_line": 0.5
+  },
+  "target_model": "Full-AAitL",
+  "baseline_models": [
+    "Baseline",
+    "w/o Critic",
+    "w/o Filter",
+    "Self-Instruct",
+    "Evol-Instruct",
+    "Random-Expansion",
+    "Difficulty-Only"
+  ],
+  "datasets": [
+    "IFEval-Judge",
+    "IFEval-Public",
+    "Stress-Core",
+    "Stress-Full"
+  ],
+  "column_layout": [
+    "Model",
+    "IFEval-Judge",
+    "Stress-Core",
+    "Stress-Full",
+    "IFEval-Public"
+  ],
+  "related_figures": [
+    "Pairwise Win Rate: Full-AAitL vs. All Baselines (3-panel bar chart)",
+    "表2：Pairwise 汇总表（table screenshot）"
+  ],
+  "extensions_for_followup_statistics": {
+    "significance_matrix_columns": [
+      "IFEval-Public Pairwise",
+      "Stress-Core Pairwise",
+      "Stress-Full Pairwise",
+      "Stress-Core Low-score Ratio Drop",
+      "Stress-Full Low-score Ratio Drop"
+    ],
+    "judge_consistency_table_columns": [
+      "Benchmark",
+      "Judge A (DeepSeek-V3)",
+      "Judge B (GPT-4o-mini)",
+      "Consistency"
+    ]
+  }
+}

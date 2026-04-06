@@ -1,0 +1,44 @@
+{
+  "table_id": "table1_overall_main_benchmarks",
+  "title": "不同模型在主要测试集上的 Overall 结果",
+  "task_type": "overall_comparison",
+  "value_requirement": "structure_only_no_numeric_values",
+  "metric": {
+    "primary": "Overall",
+    "display_name": "Avg. Overall Score",
+    "aggregation": "mean"
+  },
+  "datasets": [
+    "IFEval-Judge",
+    "IFEval-Public",
+    "Stress-Core",
+    "Stress-Full"
+  ],
+  "row_models": [
+    "Baseline",
+    "w/o Critic",
+    "w/o Filter",
+    "Full-AAitL",
+    "Self-Instruct",
+    "Evol-Instruct",
+    "Random-Expansion",
+    "Difficulty-Only"
+  ],
+  "column_layout": [
+    "Model",
+    "IFEval-Judge",
+    "IFEval-Public",
+    "Stress-Core",
+    "Stress-Full"
+  ],
+  "related_figures": [
+    "Overall Comparison on Main Benchmarks (bar chart)",
+    "表1：Overall结果（table screenshot）",
+    "Ablation Study Results (subset: Baseline/w-o Critic/w-o Filter/Full-AAitL)",
+    "Comparison with External Baselines (subset: Self-Instruct/Evol-Instruct/Random-Expansion/Difficulty-Only/Full-AAitL)"
+  ],
+  "grouping_hints": {
+    "ablation_group": ["Baseline", "w/o Critic", "w/o Filter", "Full-AAitL"],
+    "external_baseline_group": ["Self-Instruct", "Evol-Instruct", "Random-Expansion", "Difficulty-Only", "Full-AAitL"]
+  }
+}

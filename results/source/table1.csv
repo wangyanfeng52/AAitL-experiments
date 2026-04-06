@@ -1,0 +1,33 @@
+model,dataset,overall_score
+Baseline,IFEval-Judge,3.58
+Baseline,IFEval-Public,3.89
+Baseline,Stress-Core,4.07
+Baseline,Stress-Full,4.12
+w/o Critic,IFEval-Judge,3.44
+w/o Critic,IFEval-Public,3.87
+w/o Critic,Stress-Core,4.10
+w/o Critic,Stress-Full,4.12
+w/o Filter,IFEval-Judge,3.72
+w/o Filter,IFEval-Public,3.95
+w/o Filter,Stress-Core,4.33
+w/o Filter,Stress-Full,4.40
+Full-AAitL,IFEval-Judge,3.58
+Full-AAitL,IFEval-Public,3.95
+Full-AAitL,Stress-Core,4.43
+Full-AAitL,Stress-Full,4.42
+Self-Instruct,IFEval-Judge,3.42
+Self-Instruct,IFEval-Public,3.78
+Self-Instruct,Stress-Core,3.90
+Self-Instruct,Stress-Full,3.78
+Evol-Instruct,IFEval-Judge,3.60
+Evol-Instruct,IFEval-Public,3.89
+Evol-Instruct,Stress-Core,4.13
+Evol-Instruct,Stress-Full,4.07
+Random-Expansion,IFEval-Judge,3.46
+Random-Expansion,IFEval-Public,3.77
+Random-Expansion,Stress-Core,3.87
+Random-Expansion,Stress-Full,3.82
+Difficulty-Only,IFEval-Judge,3.52
+Difficulty-Only,IFEval-Public,3.98
+Difficulty-Only,Stress-Core,4.07
+Difficulty-Only,Stress-Full,4.08
