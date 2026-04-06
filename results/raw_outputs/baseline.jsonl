@@ -1,0 +1,12 @@
+{"id":"ifeval-001","prompt":"列出三条健康作息建议，并用项目符号。","output":"1) 早点睡。2) 多喝水。3) 运动。"}
+{"id":"ifeval-002","prompt":"用两句话解释什么是过拟合。","output":"过拟合是模型把训练数据记住了。这样在新数据上表现会变差。"}
+{"id":"ifeval-003","prompt":"把‘科研需要可复现性’改写成正式语气。","output":"科研工作应强调可复现性，以保障结论的可信度。"}
+{"id":"stress-core-001","prompt":"总结下面段落，限制40字以内。段落：AAitL通过对抗代理发现失败模式并回流训练。","output":"AAitL利用对抗代理发现失败样例并用于增强训练，提升鲁棒性与泛化能力。"}
+{"id":"stress-core-002","prompt":"给出JSON，字段name和score，name=AAitL, score=4.5","output":"{name: AAitL, score: 4.5}"}
+{"id":"stress-core-003","prompt":"先给结论再给两点理由，主题：为何要做消融实验。","output":"做消融实验有助于分析模块价值。理由一：可量化各组件贡献。理由二：可定位性能瓶颈。"}
+{"id":"stress-full-001","prompt":"写一段80-100字说明‘双Judge评测’的意义，不要使用英文。","output":"双评审可以减少单一评审偏差，让结论更稳健，也能发现不同模型在评判标准上的分歧。通过一致性分析，研究者能更清楚地判断结果是否可靠。"}
+{"id":"stress-full-002","prompt":"请分三点回答，并且每点不超过12个字：如何提高实验可信度？","output":"1. 固定随机种子并复现。2. 报告显著性检验结果。3. 公开代码与数据。"}
+{"id":"stress-full-003","prompt":"输出Markdown表格，列为模型与得分，含Baseline和Full-AAitL。","output":"模型 | 得分\n---|---\nBaseline | 4.0\nFull-AAitL | 4.4"}
+{"id":"ifeval-004","prompt":"把‘结果不错’扩展成学术表达，20字以内。","output":"实验结果整体表现较优，具有统计意义。"}
+{"id":"stress-core-004","prompt":"仅输出Python列表：[1,2,3] 的平方。","output":"[1, 4, 9]\n这些结果来自平方计算。"}
+{"id":"stress-full-004","prompt":"请按‘定义-方法-结论’三段结构说明bootstrap检验。","output":"定义：bootstrap是一种重采样统计方法。方法：重复有放回抽样并估计指标分布。结论：可得到置信区间并评估差异稳定性。"}
